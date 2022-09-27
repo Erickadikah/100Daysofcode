@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 # fix my code debugging
 
 print("Day 1 - string manipulation")
